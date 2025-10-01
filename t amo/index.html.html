@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Para el mejor hechicero</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#0a0a0a;
+      --bg2:#1a1a1a;
+      --card:#111111cc;
+      --accent:#c0c0c0; /* plateado */
+      --detail:#e63946; /* rojo elegante */
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;font-family:Montserrat,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background: radial-gradient(ellipse at 20% 10%, rgba(192,192,192,0.08), transparent 10%),
+                  radial-gradient(ellipse at 90% 90%, rgba(230,57,70,0.06), transparent 8%),
+                  linear-gradient(180deg,var(--bg1),var(--bg2));
+      color:#eee;display:flex;align-items:center;justify-content:center;padding:32px;
+    }
+
+    .stage{
+      width:100%;max-width:900px;min-height:500px;display:flex;align-items:center;justify-content:center;
+      padding:48px;border-radius:24px;position:relative;overflow:hidden;
+      background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      box-shadow: 0 10px 40px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.05);
+      backdrop-filter: blur(6px);
+    }
+
+    .card{
+      width:100%;padding:36px;border-radius:18px;background:linear-gradient(180deg, rgba(17,17,17,0.7), rgba(17,17,17,0.6));
+      border:1px solid rgba(255,255,255,0.08);box-shadow:0 8px 30px rgba(0,0,0,0.8);
+      display:flex;flex-direction:column;align-items:center;gap:18px;position:relative;z-index:2
+    }
+
+    .title{
+      font-family:'Great Vibes', cursive;font-size:48px;line-height:1;color:var(--accent);text-shadow:0 6px 28px rgba(255,255,255,0.15);
+      letter-spacing:1px;margin:0;text-align:center
+    }
+
+    .message{
+      font-size:20px;text-align:center;max-width:760px;margin:6px 0;color:#ddd;font-weight:600
+    }
+
+    .heart{
+      display:inline-block;font-size:20px;margin-left:8px;vertical-align:middle;color:var(--detail)
+    }
+
+    /* Hot Wheels car */
+    .car{
+      width:320px;margin-top:12px;filter:drop-shadow(0 0 10px rgba(230,57,70,0.6));border-radius:12px;
+    }
+
+    @media (max-width:520px){
+      .title{font-size:34px}
+      .message{font-size:18px}
+      .stage{padding:24px}
+      .car{width:220px}
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div class="card">
+      <h1 class="title">Para el mejor hechicero</h1>
+      <p class="message">hice lo que pude, me quedé sin plata para uno de verdad 😔 <span class="heart">❤</span></p>
+      <img class="car" src=https://i.pinimg.com/736x/10/c3/63/10c36367a645fead53abeb981d172926.jpg>
+      <p class="message">tu hot wheels JAKSJAKSJ</p>
+      <p class="message">t extraño y t amo mucho</p>
+    </div>
+  </div>
+</body>
+</html>
